@@ -46,4 +46,4 @@ A useless machine or useless box is a device that has a function but its direct 
 
 # 3. [Magnetic Fluid Speaker](https://www.youtube.com/watch?v=pgp2sp0EB7w&t=18s)
 
-![](https://github.com/Cb2116/Fall-2022-Digital-Fabrication/blob/main/Week%204/012.jpg)
+ <a href="https://www.amazon.com/Solutions-Amazing-Ferrofluid-Magnetic-Magnetism/dp/B079JQ3ZJ7/ref=asc_df_B079JQ3ZJ7/?tag=hyprod-20&linkCode=df0&hvadid=241888066999&hvpos=&hvnetw=g&hvrand=8701852448524552992&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9067609&hvtargid=pla-680944787516&psc=1"><img src="https://github.com/Cb2116/Fall-2022-Digital-Fabrication/blob/main/Week%204/012.jpg"></a>
