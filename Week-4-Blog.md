@@ -37,3 +37,9 @@
 ![](https://github.com/Cb2116/Fall-2022-Digital-Fabrication/blob/main/Week%204/mirror.gif)
 
 # 2. [Useless Box](https://drive.google.com/file/d/1EHK8otk5sMnxjU7bhKJfVpAt7Hsi1n-w/view?usp=sharing)
+
+A useless machine or useless box is a device that has a function but its direct purpose is deliberately unknown.
+
+![](https://github.com/Cb2116/Fall-2022-Digital-Fabrication/blob/main/Week%204/010.jpg)
+
+![](https://github.com/Cb2116/Fall-2022-Digital-Fabrication/blob/main/Week%204/011.jpg)
