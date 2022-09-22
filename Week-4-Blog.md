@@ -43,3 +43,5 @@ A useless machine or useless box is a device that has a function but its direct 
 ![](https://github.com/Cb2116/Fall-2022-Digital-Fabrication/blob/main/Week%204/010.jpg)
 
 ![](https://github.com/Cb2116/Fall-2022-Digital-Fabrication/blob/main/Week%204/011.jpg)
+
+# 3. [Magnetic Fluid Speaker](https://www.youtube.com/watch?v=pgp2sp0EB7w&t=18s)
