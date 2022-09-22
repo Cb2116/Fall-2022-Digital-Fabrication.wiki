@@ -6,7 +6,8 @@ The second hand represents the spreading pandemic.
 The minute hand represents the lost child.
 The hour hand represents the complaining family.
 The pandemic will move around the dial. When it encounters the child, it will take the child forward by one frame. The family will hug the child when they meet.
-All digital parts are made in C4D. And I plan to generate a 24-hour video in the end.
+
+All digital animations are made in C4D. And I plan to use Unity programming logic to generate a 24-hour video in the end.
 
 （这些所有只是prototype，我将会改变人物的形象在未来）
 
