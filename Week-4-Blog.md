@@ -30,7 +30,7 @@
 
 ![](https://github.com/Cb2116/Fall-2022-Digital-Fabrication/blob/main/Week%204/005.jpeg)
 
-### For the material of the clock, I would like to use glass or cheap crystal, or any material that is transparent and reflective. Because I want to try to combine it with the mirror background I made in Unity. I want the whole clock to have a feeling of a combination of virtual and real!
+### For the material of the clock, I would like to use glass or cheap crystal, or any material that is transparent and reflective. Because I want to try to combine it with the mirror background I made in Unity. I want the whole clock to have a feeling of a combination of virtual and reality!
 
 ![](https://github.com/Cb2116/Fall-2022-Digital-Fabrication/blob/main/Week%204/Mirror%20Unity.png)
 
