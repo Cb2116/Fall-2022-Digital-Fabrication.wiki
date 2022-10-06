@@ -16,3 +16,4 @@ I'm also trying to find interactions that can exist in this project. Maybe the s
 1. Modify the animation to make the video smoother.
 2. Beautify the lighting, scenes, and characters.
 3. Generate a 24-hour video to truly restore a real-time clock.
+4. Perhaps too few physical parts?
