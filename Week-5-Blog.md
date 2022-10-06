@@ -1,4 +1,4 @@
-## What I Done:
+## The Project:
 
 `Inspired by classmates, I decided to use this Pepper's Ghost machine.`
 
@@ -8,7 +8,11 @@
 
 <a href="https://drive.google.com/file/d/1DEDC_clDL_rV-EhiMEySBPUWznnKH1V8/view?usp=sharing"><img src="https://github.com/Cb2116/Fall-2022-Digital-Fabrication/blob/main/Week%205/005_0129.jpg"></a>
 
+## Possible Interaction:
+
+I'm also trying to find interactions that can exist in this project. Maybe the spider web in the video vibrates when the user gets close to the clock, or a spider jumps on the screen in the video...
+
 ## The Next:
 1. Modify the animation to make the video smoother.
 2. Beautify the lighting, scenes, and characters.
-3. Generate a 24-hour video to truly restore a clock.
+3. Generate a 24-hour video to truly restore a real-time clock.
